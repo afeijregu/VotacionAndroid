@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">VotacionPolitica</string>
+    <string name="nif">NIF</string>
+<string name="password">Contraseña</string>
+<string name="entrar">Entrar</string>
+<string name="elijaSuVoto">Elija su voto...</string>
+<string name="formatoIncorrecto">Formato incorrecto</string>
+<string name="usuarioPasswordIncorrecto">Usuario y/o contraseña incorrectos</string>
+<string name="usuarioYaHaVotado">El usuario ya ha votado</string>
+<string name="vota">Vota</string>
+<string name="title_activity_votacion">Votacion</string>
+<string name="imposible_realizar_votacion">No es posible realizar la votación</string>
+</resources>
